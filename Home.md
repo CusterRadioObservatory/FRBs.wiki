@@ -1,5 +1,17 @@
-Welcome to the FRBs wiki!
+This is the project page for setting up a Fast Radio Burst detection system at Custer Observatory.
 
-News:  
+### About FRBs
 
-New proposed schematic for the dish [here](https://github.com/CusterRadioObservatory/FRBs/blob/master/FRB_Dish_System_Diagram.pdf)
+For a primer on FRBs, see Jeffrey Lichtman's [radio burst primer](https://github.com/CusterRadioObservatory/FRBs/blob/master/Burst%20Primer.pdf).
+
+One FRB in particualr, FRB121102, has been observed to repeat. This paper by Chatterjee et. al. pinpoint the source at Right Ascension 5h 31m 58.70s, declination +33°08'52.5" and the discovery of a likely optical counterpart. This is located near M36, in the constellation Auriga.
+
+
+### Project Objective
+
+Ongoing observation of the FRB121102 source location at 1.7GHz in the vein of detecting additional bursts. Raw signal data should be saved and catalogued for ongoing analysis.
+
+
+### System design
+
+The initial goal is to repurpose the 2.5m static dish at Custer observatory for the FRB program. A tentative schematic of this system is [here](https://github.com/CusterRadioObservatory/FRBs/blob/master/FRB_Dish_System_Diagram.pdf).
