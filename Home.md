@@ -1,3 +1,4 @@
 Welcome to the FRBs wiki!
 
-We will put useful stuff here, yes?
+News:  New proposed schematic for the dish:
+[here](FRB_Dish_System_Diagram.pdf)
