@@ -6,6 +6,7 @@ For a primer on FRBs, see Jeffrey Lichtman's [radio burst primer](https://github
 
 One FRB in particualr, FRB121102, has been observed to repeat. This paper by Chatterjee et. al. pinpoint the source at Right Ascension 5h 31m 58.70s, declination +33°08'52.5" and the discovery of a likely optical counterpart. This is located near M36, in the constellation Auriga.
 
+For additional reading, see here [here](https://github.com/CusterRadioObservatory/FRBs/wiki/FRB-Papers).
 
 ### Project Objective
 
