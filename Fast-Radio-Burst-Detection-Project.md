@@ -14,4 +14,7 @@ Ongoing observation of the FRB121102 source location at 1.7GHz in the vein of de
 
 ### System design
 
-The initial goal is to repurpose the 2.5m dish at Custer observatory for the FRB program. A tentative schematic of this system is [here](https://github.com/CusterRadioObservatory/FRBs/blob/master/FRB_Dish_System_Diagram.pdf).
+The initial goal is to repurpose the 2.5m dish at Custer observatory for the FRB program. 
+
+A tentative schematic of this system:
+ ![FRB Detection System Diagram](https://github.com/CusterRadioObservatory/FRBs/blob/master/FRB_Dish_System_Diagram.png)
