@@ -17,5 +17,6 @@ Ongoing observation of the FRB121102 source location at 1.7GHz in the vein of de
 
 The initial goal is to repurpose the 2.5m dish at Custer observatory for the FRB program. 
 
-A tentative schematic of this system:
+A tentative schematic of this system is below. As of 3/6/17 I consider it out of date, as pathfinder work to date has indicated the need for a more powerful PC than a single board computer will provide. Would like to look into connecting some kind of long-range USB to but the SDR receiver right at the dish but keeping the PC on the rack in the radio room. It would be particularly nice to implement this in a way that we don't need any more lines run than what's already in the ground. A laser transceiver, for example, would permit an arbitrary number of USB connections and the coax would be used for low voltage power only. 
+
  ![FRB Detection System Diagram](https://github.com/CusterRadioObservatory/FRBs/blob/master/FRB_Dish_System_Diagram.png)
